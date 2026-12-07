@@ -1,7 +1,7 @@
 window.CATALOG = {
  "last_verified": "2026-11",
- "generated": "2026-11-30",
- "new_since": "2026-05-31",
+ "generated": "2026-12-07",
+ "new_since": "2026-06-07",
  "owners": [
   {
    "key": "OSSE",
